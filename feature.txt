@@ -1,1 +1,2 @@
 attempt 1: Ты — worker Swarm Engine. Выполни objective в текущем git worktree.
+attempt 1: Ты — worker Swarm Engine. Выполни objective в текущем git worktree.
